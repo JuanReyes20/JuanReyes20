@@ -6,6 +6,11 @@ Software developer from Tunja, Colombia, trained in Software Analysis and Develo
 
 ## Featured project
 
+### [Crisis Core](https://github.com/JuanReyes20/crisis-core)
+A browser-based tactical medical simulator. Keep a heart attack patient alive until evacuation arrives, using quick actions and typed orders. Built with React and TypeScript, with a tested game engine.
+
+## Pilot project
+
 ### [Crono-Logic](https://github.com/JuanReyes20/Crono-Logic-Innovate-AI-Assistant)
 Analysis and design of an AI assistant for managing tasks, calendar and reminders by voice or text. Team project at SENA: requirements, use cases, user stories and architecture diagrams.
 
